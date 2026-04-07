@@ -1,8 +1,8 @@
-Aastha/README.md
-👋 Hi, I’m Aastha
-👀 Invested in becoming a brilliant developer 😃.
-💞️ Looking to collaborate on any new and exciting ideas (might even tell you some of mine).
-📫 How to reach me?? 🤔 just send an email at (aasthanagpal05@gmail.com).
+## Aastha/README.md
+##👋 Hi, I’m Aastha
+## 👀 Invested in becoming a brilliant developer 😃.
+## 💞️ Looking to collaborate on any new and exciting ideas (might even tell you some of mine).
+## 📫 How to reach me?? 🤔 just send an email at (aasthanagpal05@gmail.com).
 <!--
 **Aastha1Nagpal/Aastha1Nagpal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
